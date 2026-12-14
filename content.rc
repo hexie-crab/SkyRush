@@ -1,0 +1,4 @@
+1 ICON "art/sky.ico"
+101 RCDATA "art/sunset.png"
+102 RCDATA "art/arctic.png"
+103 RCDATA "racing.hlsl"

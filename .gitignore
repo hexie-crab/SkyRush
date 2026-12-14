@@ -1,0 +1,14 @@
+*.exe
+*.res
+*.o
+*.obj
+*.pdb
+*.log
+*.bak
+*_private.h
+*_private.rc
+Makefile.win
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
